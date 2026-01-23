@@ -1,0 +1,95 @@
+{"level":"info","message":"[mb:2525] mountebank v2.9.2 now taking orders - point your browser to http://localhost:2525/ for help","timestamp":"2026-01-23T13:55:10.939Z"}
+{"level":"info","message":"[mb:2525] GET /images/book.jpg","timestamp":"2026-01-23T13:55:16.005Z"}
+{"level":"info","message":"[mb:2525] GET /images/book.jpg","timestamp":"2026-01-23T13:55:17.566Z"}
+{"level":"info","message":"[mb:2525] GET /images/book.jpg","timestamp":"2026-01-23T13:55:18.249Z"}
+{"level":"info","message":"[mb:2525] GET /images/book.jpg","timestamp":"2026-01-23T13:57:06.940Z"}
+{"level":"info","message":"[mb:2525] GET /images/book.jpg","timestamp":"2026-01-23T13:57:08.949Z"}
+{"level":"info","message":"[mb:2525] GET /images/book.jpg","timestamp":"2026-01-23T14:01:32.001Z"}
+{"level":"info","message":"[mb:2525] GET /images/book.jpg","timestamp":"2026-01-23T14:01:32.820Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T14:02:06.018Z"}
+{"level":"info","message":"[http:5001 Exercício 1] Open for business...","timestamp":"2026-01-23T14:02:06.024Z"}
+{"level":"info","message":"[mb:2525] DELETE /imposters/5001","timestamp":"2026-01-23T14:02:09.932Z"}
+{"level":"info","message":"[http:5001 Exercício 1] Ciao for now","timestamp":"2026-01-23T14:02:09.933Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T14:02:11.770Z"}
+{"level":"info","message":"[http:5001 Exercício 1] Open for business...","timestamp":"2026-01-23T14:02:11.772Z"}
+{"level":"info","message":"[mb:2525] GET /imposters/5001","timestamp":"2026-01-23T14:02:13.338Z"}
+{"level":"info","message":"[mb:2525] GET /imposters/5001","timestamp":"2026-01-23T14:02:14.772Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:55914 => GET /","timestamp":"2026-01-23T14:02:21.635Z"}
+{"level":"info","message":"[http:5001 Exercício 1] no predicate match, using default response","timestamp":"2026-01-23T14:02:21.637Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:55916 => GET /","timestamp":"2026-01-23T14:02:22.812Z"}
+{"level":"info","message":"[http:5001 Exercício 1] no predicate match, using default response","timestamp":"2026-01-23T14:02:22.813Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:55922 => GET /api/marcas","timestamp":"2026-01-23T14:02:25.801Z"}
+{"level":"info","message":"[http:5001 Exercício 1] no predicate match, using default response","timestamp":"2026-01-23T14:02:25.802Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:55924 => GET /api/marcas","timestamp":"2026-01-23T14:02:26.603Z"}
+{"level":"info","message":"[http:5001 Exercício 1] no predicate match, using default response","timestamp":"2026-01-23T14:02:26.604Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:55926 => GET /api/marcas","timestamp":"2026-01-23T14:02:27.122Z"}
+{"level":"info","message":"[http:5001 Exercício 1] no predicate match, using default response","timestamp":"2026-01-23T14:02:27.123Z"}
+{"level":"info","message":"[mb:2525] DELETE /imposters/5001","timestamp":"2026-01-23T14:03:12.819Z"}
+{"level":"info","message":"[http:5001 Exercício 1] Ciao for now","timestamp":"2026-01-23T14:03:12.820Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T14:03:14.094Z"}
+{"level":"info","message":"[http:5001 Exercício 1] Open for business...","timestamp":"2026-01-23T14:03:14.097Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:55720 => GET /api/marcas","timestamp":"2026-01-23T14:03:15.383Z"}
+{"level":"info","message":"[http:5001 Exercício 1] no predicate match, using default response","timestamp":"2026-01-23T14:03:15.383Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:55722 => GET /api/marcas","timestamp":"2026-01-23T14:03:15.950Z"}
+{"level":"info","message":"[http:5001 Exercício 1] no predicate match, using default response","timestamp":"2026-01-23T14:03:15.951Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:55724 => GET /api/marcas","timestamp":"2026-01-23T14:03:16.302Z"}
+{"level":"info","message":"[http:5001 Exercício 1] no predicate match, using default response","timestamp":"2026-01-23T14:03:16.303Z"}
+{"level":"info","message":"[mb:2525] DELETE /imposters/5001","timestamp":"2026-01-23T14:18:29.003Z"}
+{"level":"info","message":"[http:5001 Exercício 1] Ciao for now","timestamp":"2026-01-23T14:18:29.004Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T14:18:30.721Z"}
+{"level":"info","message":"[http:5001 Exercício 1] Open for business...","timestamp":"2026-01-23T14:18:30.723Z"}
+{"level":"info","message":"[mb:2525] GET /imposters/5001","timestamp":"2026-01-23T14:18:33.162Z"}
+{"level":"info","message":"[mb:2525] GET /imposters/5001","timestamp":"2026-01-23T14:18:33.756Z"}
+{"level":"info","message":"[mb:2525] GET /imposters/5001","timestamp":"2026-01-23T14:18:34.296Z"}
+{"level":"info","message":"[mb:2525] GET /imposters/5001","timestamp":"2026-01-23T14:18:34.530Z"}
+{"level":"info","message":"[mb:2525] GET /imposters/5001","timestamp":"2026-01-23T14:18:34.690Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:62028 => GET /","timestamp":"2026-01-23T14:18:38.417Z"}
+{"level":"info","message":"[http:5001 Exercício 1] no predicate match, using default response","timestamp":"2026-01-23T14:18:38.418Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:62034 => GET /api/marcas","timestamp":"2026-01-23T14:18:41.807Z"}
+{"level":"info","message":"[http:5001 Exercício 1] ::ffff:127.0.0.1:55497 => GET /api/marcas","timestamp":"2026-01-23T14:28:55.498Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T14:56:45.217Z"}
+{"level":"error","message":"[mb:2525] Invalid JSON: {\r\n   \"port\":5002,\r\n   \"protocol\":\"http\",\r\n   \"name\":\"Exercício 2\",\r\n   \"stubs\":[\r\n      {\r\n         \"responses\":[\r\n            {\r\n               \"is\":{\r\n                  \"statusCode\":200,\r\n                  \"headers\":{\r\n                     \"Content-Type\":\"application/json\"\r\n                  },\r\n                  \"body\": {\r\n                     \"Toyota\":{\r\n                        \"id\": 1,\r\n                        \"modelo\": \"Toyota 123\",\r\n                        \"preco\": 1500.00\r\n                     }\r\n                  }\r\n               }\r\n            }\r\n         ],\r\n         \"predicates\":[\r\n            {\r\n               \"and\":[\r\n                  {\r\n                     \"equals\":{\r\n                        \"path\":\"/api/cars\",\r\n                        \"method\":\"GET\",\r\n                        \"query\": { \"brand\": \"Toyota\" },\r\n                     }\r\n                  }\r\n               ]\r\n            }\r\n         ]\r\n      }\r\n   ]\r\n}","timestamp":"2026-01-23T14:56:45.218Z"}
+{"level":"info","message":"[mb:2525] DELETE /imposters/5002","timestamp":"2026-01-23T14:56:48.422Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T14:56:54.987Z"}
+{"level":"error","message":"[mb:2525] Invalid JSON: {\r\n   \"port\":5002,\r\n   \"protocol\":\"http\",\r\n   \"name\":\"Exercício 2\",\r\n   \"stubs\":[\r\n      {\r\n         \"responses\":[\r\n            {\r\n               \"is\":{\r\n                  \"statusCode\":200,\r\n                  \"headers\":{\r\n                     \"Content-Type\":\"application/json\"\r\n                  },\r\n                  \"body\": {\r\n                     \"Toyota\":{\r\n                        \"id\": 1,\r\n                        \"modelo\": \"Toyota 123\",\r\n                        \"preco\": 1500.00\r\n                     }\r\n                  }\r\n               }\r\n            }\r\n         ],\r\n         \"predicates\":[\r\n            {\r\n               \"and\":[\r\n                  {\r\n                     \"equals\":{\r\n                        \"path\":\"/api/cars\",\r\n                        \"method\":\"GET\",\r\n                        \"query\": { \"brand\": \"Toyota\" },\r\n                     }\r\n                  }\r\n               ]\r\n            }\r\n         ]\r\n      }\r\n   ]\r\n}","timestamp":"2026-01-23T14:56:54.988Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T15:01:29.166Z"}
+{"level":"info","message":"[http:5002 Exercício 2] Open for business...","timestamp":"2026-01-23T15:01:29.168Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:64087 => GET /api/marcas","timestamp":"2026-01-23T15:01:32.044Z"}
+{"level":"info","message":"[http:5002 Exercício 2] no predicate match, using default response","timestamp":"2026-01-23T15:01:32.045Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:64094 => GET /","timestamp":"2026-01-23T15:01:36.247Z"}
+{"level":"info","message":"[http:5002 Exercício 2] no predicate match, using default response","timestamp":"2026-01-23T15:01:36.247Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:56777 => GET /api/cars?brand=Toyota","timestamp":"2026-01-23T15:01:48.330Z"}
+{"level":"info","message":"[mb:2525] DELETE /imposters/5002","timestamp":"2026-01-23T15:01:52.097Z"}
+{"level":"info","message":"[http:5002 Exercício 2] Ciao for now","timestamp":"2026-01-23T15:01:52.098Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T15:01:53.866Z"}
+{"level":"info","message":"[http:5002 Exercício 2] Open for business...","timestamp":"2026-01-23T15:01:53.867Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:54051 => GET /api/cars","timestamp":"2026-01-23T15:08:05.397Z"}
+{"level":"info","message":"[http:5002 Exercício 2] no predicate match, using default response","timestamp":"2026-01-23T15:08:05.398Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:54053 => GET /api/cars","timestamp":"2026-01-23T15:08:05.991Z"}
+{"level":"info","message":"[http:5002 Exercício 2] no predicate match, using default response","timestamp":"2026-01-23T15:08:05.992Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:54057 => GET /api/cars?brand=Toyota","timestamp":"2026-01-23T15:08:08.169Z"}
+{"level":"info","message":"[mb:2525] DELETE /imposters/5002","timestamp":"2026-01-23T15:08:51.650Z"}
+{"level":"info","message":"[http:5002 Exercício 2] Ciao for now","timestamp":"2026-01-23T15:08:51.651Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T15:08:53.132Z"}
+{"level":"info","message":"[http:5002 Exercício 2] Open for business...","timestamp":"2026-01-23T15:08:53.134Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:63440 => GET /api/cars?brand=Toyota","timestamp":"2026-01-23T15:08:54.915Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:63443 => GET /api/cars?brand=Toyota","timestamp":"2026-01-23T15:08:56.407Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:63450 => GET /api/cars","timestamp":"2026-01-23T15:09:00.369Z"}
+{"level":"info","message":"[http:5002 Exercício 2] no predicate match, using default response","timestamp":"2026-01-23T15:09:00.369Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:63451 => GET /api/cars","timestamp":"2026-01-23T15:09:00.879Z"}
+{"level":"info","message":"[http:5002 Exercício 2] no predicate match, using default response","timestamp":"2026-01-23T15:09:00.879Z"}
+{"level":"info","message":"[mb:2525] DELETE /imposters/5002","timestamp":"2026-01-23T15:23:54.211Z"}
+{"level":"info","message":"[http:5002 Exercício 2] Ciao for now","timestamp":"2026-01-23T15:23:54.212Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T15:23:56.236Z"}
+{"level":"info","message":"[http:5002 Exercício 2] Open for business...","timestamp":"2026-01-23T15:23:56.238Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:54752 => GET /api/cars?brand=Toyota","timestamp":"2026-01-23T15:23:58.539Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:54757 => GET /api/cars?brand=Toyota","timestamp":"2026-01-23T15:24:01.380Z"}
+{"level":"info","message":"[mb:2525] DELETE /imposters/5002","timestamp":"2026-01-23T15:24:20.541Z"}
+{"level":"info","message":"[http:5002 Exercício 2] Ciao for now","timestamp":"2026-01-23T15:24:20.542Z"}
+{"level":"info","message":"[mb:2525] DELETE /imposters/5002","timestamp":"2026-01-23T15:29:33.722Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T15:29:37.428Z"}
+{"level":"error","message":"[mb:2525] Invalid JSON: {\r\n   \"port\":5002,\r\n   \"protocol\":\"http\",\r\n   \"name\":\"Exercício 2\",\r\n   \"stubs\":[\r\n      {\r\n         \"responses\":[\r\n            {\r\n               \"is\":{\r\n                  \"statusCode\":200,\r\n                  \"headers\":{\r\n                     \"Content-Type\":\"application/json\"\r\n                  },\r\n                  \"body\": {\r\n                     \"brand\": \"Toyota\",\r\n                     \"results\": {\r\n                        \"id\": 1,\r\n                        \"modelo\": \"Toyota Mega 67\",\r\n                        \"preco\": 6770.54\r\n                     }\r\n                  }\r\n               }\r\n            }\r\n         ],\r\n         \"predicates\":[\r\n            {\r\n               \"and\":[\r\n                  {\r\n                     \"equals\":{\r\n                        \"path\":\"/api/cars\",\r\n                        \"method\":\"GET\",\r\n                        \"query\": { \"brand\": \"Toyota\" }\r\n                     }\r\n                  }\r\n               ]\r\n            }\r\n         ],\r\n      },\r\n      {\r\n                  \"responses\":[\r\n            {\r\n               \"is\":{\r\n                  \"statusCode\":200,\r\n                  \"headers\":{\r\n                     \"Content-Type\":\"application/json\"\r\n                  },\r\n                  \"body\": {\r\n                     \"results\": []\r\n                  }\r\n               }\r\n            }\r\n         ],\r\n         \"predicates\":[\r\n            {\r\n               \"and\":[\r\n                  {\r\n                     \"equals\":{\r\n                        \"path\":\"/api/cars\",\r\n                        \"method\":\"GET\"\r\n                     }\r\n                  }\r\n               ]\r\n            }\r\n         ]\r\n      }\r\n   ]\r\n}","timestamp":"2026-01-23T15:29:37.429Z"}
+{"level":"info","message":"[mb:2525] POST /imposters","timestamp":"2026-01-23T15:30:00.303Z"}
+{"level":"info","message":"[http:5002 Exercício 2] Open for business...","timestamp":"2026-01-23T15:30:00.304Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:62402 => GET /api/cars?brand=Toyota","timestamp":"2026-01-23T15:30:01.895Z"}
+{"level":"info","message":"[http:5002 Exercício 2] ::ffff:127.0.0.1:62411 => GET /api/cars","timestamp":"2026-01-23T15:30:07.137Z"}

@@ -1,0 +1,73 @@
+POST http://localhost:2525/imposters
+
+{
+   "port":5002,
+   "protocol":"http",
+   "name":"Exercício 2",
+   "stubs":[
+      {
+         "responses":[
+            {
+               "is":{
+                  "statusCode":200,
+                  "headers":{
+                     "Content-Type":"application/json"
+                  },
+                  "body":{
+                     "brand":"Toyota",
+                     "results":{
+                        "id":1,
+                        "modelo":"Toyota Mega 67",
+                        "preco":6770.54
+                     }
+                  }
+               }
+            }
+         ],
+         "predicates":[
+            {
+               "and":[
+                  {
+                     "equals":{
+                        "path":"/api/cars",
+                        "method":"GET",
+                        "query":{
+                           "brand":"Toyota"
+                        }
+                     }
+                  }
+               ]
+            }
+         ]
+      },
+      {
+         "responses":[
+            {
+               "is":{
+                  "statusCode":200,
+                  "headers":{
+                     "Content-Type":"application/json"
+                  },
+                  "body":{
+                     "results":[
+                        
+                     ]
+                  }
+               }
+            }
+         ],
+         "predicates":[
+            {
+               "and":[
+                  {
+                     "equals":{
+                        "path":"/api/cars",
+                        "method":"GET"
+                     }
+                  }
+               ]
+            }
+         ]
+      }
+   ]
+}
